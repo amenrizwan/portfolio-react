@@ -1,44 +1,42 @@
 import React from 'react'
 import ProjectCard from './ProjectCard'
 
-
 const projects = [
-{
-title: 'AI-Based Personal Health Care Assistant',
-description:
-'Developed a Flask + MongoDB health assistant that performs automated symptom checks, smart prescription reminders, and provides personalized dietary suggestions — improving user adherence by 40%.',
-stack: ['Flask', 'MongoDB', 'Python', 'NLP'],
-live: '#',
-repo: 'https://github.com/fathimanasar284'
-},
-{
-title: 'VoyageVista – AI-Powered Tourist Spot Exploration Website',
-description:
-'Created a full-stack travel platform using Flask and JavaScript, featuring smart search, personalized recommendations, and AI chatbot support for over 100+ destinations across India.',
-stack: ['Flask', 'JavaScript', 'HTML', 'CSS'],
-live: '#',
-repo: 'https://github.com/fathimanasar284'
-},
-{
-title: 'EduBot – AI-Powered University Assistant Chatbot',
-description:
-'Built a university chatbot using Flask and NLP to handle 70+ campus-related queries, student login, and timetable access — enhancing onboarding and self-service by 60%.',
-stack: ['Flask', 'Python', 'NLP', 'HTML', 'CSS'],
-live: '#',
-repo: 'https://github.com/fathimanasar284'
-}
+  {
+    title: 'E-Commerce Website for Musical Instruments',
+    description:
+      'Developed and maintained a full-scale e-commerce website as a freelance Web Developer at Luminarylines. Implemented responsive UI/UX, SEO optimization, backend integrations with PHP & MySQL, and continuous performance improvements.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL'],
+    live: '#',
+    repo: 'https://github.com/amenrizwan',
+  },
+  {
+    title: 'Tourist Spot Explorer',
+    description:
+      'A travel recommendation platform providing global tourist spot insights. Designed UI components, structured navigation flow, and ensured clean responsive layouts focused on usability.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'UI/UX'],
+    live: '#',
+    repo: 'https://github.com/amenrizwan',
+  },
+  {
+    title: 'Plant Growth Tracker',
+    description:
+      'A Java-based desktop application that records, monitors, and analyzes plant growth patterns over time. Built with clean interface logic and structured data handling.',
+    stack: ['Java'],
+    live: '#',
+    repo: 'https://github.com/amenrizwan',
+  },
 ]
 
-
 export default function Projects() {
-return (
-<section id="projects" className="mt-12">
-<h2 className="text-2xl font-bold mb-4">Projects</h2>
-<div className="grid gap-4 md:grid-cols-2">
-{projects.map((p) => (
-<ProjectCard key={p.title} project={p} />
-))}
-</div>
-</section>
-)
+  return (
+    <section id="projects" className="mt-12">
+      <h2 className="text-2xl font-bold mb-4">Projects</h2>
+      <div className="grid gap-4 md:grid-cols-2">
+        {projects.map((p) => (
+          <ProjectCard key={p.title} project={p} />
+        ))}
+      </div>
+    </section>
+  )
 }
